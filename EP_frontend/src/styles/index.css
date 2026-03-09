@@ -1,0 +1,209 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===========================
+   GLOBAL THEME
+=========================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-100 dark:bg-gray-950 text-gray-800 dark:text-gray-200;
+  letter-spacing: 0.3px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth color transitions */
+* {
+  @apply transition-colors duration-200;
+}
+
+/* Focus accessibility */
+:focus-visible {
+  @apply outline-none ring-2 ring-blue-500 ring-offset-2;
+}
+
+/* ===========================
+   BUTTON SYSTEM
+=========================== */
+
+.btn {
+  @apply px-5 py-2 rounded-lg font-semibold shadow-sm transition-all duration-200;
+}
+
+.btn:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* Variants */
+.btn-blue {
+  @apply bg-blue-600 text-white hover:bg-blue-700 active:scale-95 shadow-md;
+}
+
+.btn-green {
+  @apply bg-green-600 text-white hover:bg-green-700 active:scale-95 shadow-md;
+}
+
+.btn-red {
+  @apply bg-red-600 text-white hover:bg-red-700 active:scale-95 shadow-md;
+}
+
+.btn-yellow {
+  @apply bg-yellow-500 text-black hover:bg-yellow-600 active:scale-95 shadow-md;
+}
+
+.btn-gray {
+  @apply bg-gray-600 text-white hover:bg-gray-700 active:scale-95 shadow-md;
+}
+
+/* Sizes */
+.btn-sm {
+  @apply px-3 py-1 text-sm;
+}
+
+.btn-lg {
+  @apply px-6 py-3 text-lg;
+}
+
+/* ===========================
+   CARD SYSTEM
+=========================== */
+
+.card {
+  @apply bg-white dark:bg-gray-900
+         p-6 rounded-2xl
+         border border-gray-200 dark:border-gray-800
+         shadow-md;
+}
+
+.card-hover {
+  @apply hover:-translate-y-1 hover:shadow-lg transition-all;
+}
+
+/* ===========================
+   INPUT SYSTEM
+=========================== */
+
+.input {
+  @apply bg-gray-50 dark:bg-gray-800
+         border border-gray-300 dark:border-gray-600
+         text-gray-800 dark:text-gray-200
+         p-3 rounded-lg w-full
+         focus:outline-none focus:ring-2 focus:ring-blue-500
+         transition;
+}
+
+.input-style {
+  @apply w-full p-3 rounded-xl
+         bg-gray-50 dark:bg-gray-800
+         border border-gray-300 dark:border-gray-700
+         focus:ring-2 focus:ring-blue-500
+         outline-none transition;
+}
+
+/* ===========================
+   TABLE SYSTEM
+=========================== */
+
+.table-container {
+  @apply bg-white dark:bg-gray-900
+         rounded-2xl shadow-md overflow-hidden
+         border border-gray-200 dark:border-gray-800;
+}
+
+.table th {
+  @apply bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-semibold;
+}
+
+.table tr {
+  @apply border-t border-gray-200 dark:border-gray-800 transition;
+}
+
+.table tr:hover {
+  @apply bg-gray-100 dark:bg-gray-800;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 10px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #374151;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badge {
+  @apply px-3 py-1 rounded-full text-xs font-semibold;
+}
+
+.badge-success {
+  @apply bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300;
+}
+
+.badge-danger {
+  @apply bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300;
+}
+
+.badge-warning {
+  @apply bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===========================
+   PROFESSIONAL POLISH
+=========================== */
+
+/* Smooth Card Appearance */
+.glass-card {
+  @apply bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border border-gray-200 dark:border-gray-800 rounded-2xl shadow-lg;
+}
+
+/* Page section spacing helper */
+.section {
+  @apply max-w-7xl mx-auto px-4 md:px-8 py-8;
+}
+
+/* Subtle hover elevation */
+.hover-elevate {
+  @apply hover:-translate-y-1 hover:shadow-xl transition-all duration-200;
+}
